@@ -1,0 +1,39 @@
+<form method="POST" action="https://api.web3forms.com/submit">
+  <input type="hidden" name="access_key" value="2b7c167e-e8f8-468a-bf10-c6af131fd808">
+  <input type="hidden" name="subject" value="New Lab Coordinator Application">
+  
+  <h2>Biochem Experiments Club — Lab Coordinator Application</h2>
+
+  <label>Full Name:</label><br>
+  <input type="text" name="Full Name" required><br><br>
+
+  <label>Grade & Section:</label><br>
+  <input type="text" name="Grade & Section" required><br><br>
+
+  <label>Telegram Username (@…):</label><br>
+  <input type="text" name="Telegram Username" required><br><br>
+
+  <label>Why do you want to be a Lab Coordinator?</label><br>
+  <textarea name="Motivation" rows="4" required></textarea><br><br>
+
+  <label>How responsible are you with lab materials and safety?</label><br>
+  <textarea name="Responsibility" rows="4" required></textarea><br><br>
+
+  <label>Have you ever worked in a lab before?</label><br>
+  <textarea name="Experience" rows="4"></textarea><br><br>
+
+  <label>Will you arrive early, help set up, clean up, and enforce safety?</label><br>
+  <select name="Safety Commitment" required>
+    <option value="Yes, always">Yes, always</option>
+    <option value="Maybe">Maybe</option>
+    <option value="No">No</option>
+  </select><br><br>
+
+  <label>If a member behaves unsafely, will you step in?</label><br>
+  <select name="Handle Unsafe Behavior" required>
+    <option value="Yes, immediately">Yes, immediately</option>
+    <option value="Only if asked">Only if asked</option>
+  </select><br><br>
+
+  <button type="submit">Submit Application</button>
+</form>

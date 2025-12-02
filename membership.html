@@ -1,0 +1,36 @@
+<form method="POST" action="https://api.web3forms.com/submit">
+  <input type="hidden" name="access_key" value="2b7c167e-e8f8-468a-bf10-c6af131fd808">
+  <input type="hidden" name="subject" value="New Member Application">
+  
+  <h2>Biochem Experiments Club — Member Application</h2>
+  
+  <label>Full Name:</label><br>
+  <input type="text" name="Full Name" required><br><br>
+
+  <label>Grade & Section:</label><br>
+  <input type="text" name="Grade & Section" required><br><br>
+
+  <label>Telegram Username (@…):</label><br>
+  <input type="text" name="Telegram Username" required><br><br>
+
+  <label>Why do you want to join the club?</label><br>
+  <textarea name="Motivation" rows="4" required></textarea><br><br>
+
+  <label>Are you excited to do BOTH biology and chemistry experiments?</label><br>
+  <select name="Excitement" required>
+    <option value="Yes, absolutely!">Yes, absolutely!</option>
+    <option value="Yes, but I’m new">Yes, but I’m new</option>
+    <option value="Not really">Not really</option>
+  </select><br><br>
+
+  <label>How will you behave in the lab? (No cutting class)</label><br>
+  <textarea name="Behavior" rows="4" required></textarea><br><br>
+
+  <label>Will you follow all lab safety rules?</label><br>
+  <select name="Safety" required>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+  </select><br><br>
+
+  <button type="submit">Submit Application</button>
+</form>
